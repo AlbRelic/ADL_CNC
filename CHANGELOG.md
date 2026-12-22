@@ -2,6 +2,14 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.31 · 22/12/2026
+
+- Anteprima durante la lavorazione, movimento fluido: la fresa nell'anteprima segue la posizione vera della macchina anche dentro una riga lunga. Prima restava ferma fino alla riga successiva e poi saltava, soprattutto nei tratti dritti lunghi.
+- Anteprima durante la lavorazione: il disegno si aggiorna in modo continuo invece che a scatti, circa tre volte al secondo com'era prima.
+- Il materiale tolto e la barra di avanzamento seguono lo stesso punto della fresa, senza anticipare né restare indietro.
+- Se la posizione letta dalla macchina è lontana dal percorso, l'anteprima torna a seguire le righe del file come prima, senza mostrare posizioni inventate.
+- Con il quarto asse l'inseguimento tiene conto anche della rotazione.
+
 ## Versione 0.1.30 · 22/12/2026
 
 - Lavoro guidato, nuovo riquadro «Utensile per iniziare» nel passo Avvio: mostra l'utensile montato adesso sulla macchina e la prima fresa richiesta dal file, con numero e nome, così si vede subito se coincidono.
