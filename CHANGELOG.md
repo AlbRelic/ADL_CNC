@@ -2,6 +2,15 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.32 · 23/12/2026
+
+- Due stili nuovi nelle Impostazioni del programma (pulsante con l'ingranaggio, in alto): ora gli stili sono sei.
+- Stile Artico: grigio-blu freddo e riposante, con testi chiari e selezioni azzurre.
+- Stile Mocha: blu-viola scuro e morbido, con testi color lavanda chiaro e selezioni viola.
+- I due stili nuovi valgono per tutto il programma, compresa la pagina CAM, e restano scelti anche dopo la chiusura.
+- I nomi dei due stili sono tradotti in italiano, inglese, tedesco, spagnolo e francese.
+- I quattro stili di prima (Petrolio, Chiaro, Scuro, Schiarito) restano identici.
+
 ## Versione 0.1.31 · 22/12/2026
 
 - Anteprima durante la lavorazione, movimento fluido: la fresa nell'anteprima segue la posizione vera della macchina anche dentro una riga lunga. Prima restava ferma fino alla riga successiva e poi saltava, soprattutto nei tratti dritti lunghi.
