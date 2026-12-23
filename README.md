@@ -4,21 +4,17 @@ Controller per Windows dedicato alle fresatrici Makera Z1 e Z1 Pro. Riunisce col
 
 È pensato per chi prepara i percorsi in un CAM e vuole accompagnare il passaggio dal file alla lavorazione con istruzioni in italiano. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca un’origine con la sonda o si ripete un lavoro già conservato sulla macchina. Le procedure guidate raccolgono le impostazioni necessarie e riducono la necessità di ricordare comandi da console.
 
-**Versione: 0.1.32. Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.33. Distribuzione: Solo A Pagamento.**
 
 Compatibile con Makera Z1 e Z1 Pro. Makera e Z1 sono marchi dei rispettivi proprietari.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it)
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.32 · 23/12/2026
+## Novità della versione 0.1.33 · 24/12/2026
 
-- Due stili nuovi nelle Impostazioni del programma (pulsante con l'ingranaggio, in alto): ora gli stili sono sei.
-- Stile Artico: grigio-blu freddo e riposante, con testi chiari e selezioni azzurre.
-- Stile Mocha: blu-viola scuro e morbido, con testi color lavanda chiaro e selezioni viola.
-- I due stili nuovi valgono per tutto il programma, compresa la pagina CAM, e restano scelti anche dopo la chiusura.
-- I nomi dei due stili sono tradotti in italiano, inglese, tedesco, spagnolo e francese.
-- I quattro stili di prima (Petrolio, Chiaro, Scuro, Schiarito) restano identici.
+- Versione allineata a MillDeck e ADL CAM: i tre programmi si aggiornano insieme.
+- Nessuna modifica ai comandi della macchina in questa versione.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->

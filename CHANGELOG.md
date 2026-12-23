@@ -2,6 +2,11 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.33 · 24/12/2026
+
+- Versione allineata a MillDeck e ADL CAM: i tre programmi si aggiornano insieme.
+- Nessuna modifica ai comandi della macchina in questa versione.
+
 ## Versione 0.1.32 · 23/12/2026
 
 - Due stili nuovi nelle Impostazioni del programma (pulsante con l'ingranaggio, in alto): ora gli stili sono sei.
