@@ -2,6 +2,17 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.34 · 24/12/2026
+
+- Macro della macchina: nella pagina Macchina, dentro «Vai a…», la nuova voce «Macro» coi movimenti pronti. Ogni macro prima alza la fresa e poi si sposta, chiede conferma e parte solo a macchina collegata e ferma.
+- Vai al cambio utensile: porta il mandrino al punto del cambio senza rifare gli zeri.
+- Pulizia: un pulsante solo. Al primo tocco il mandrino va al centro; a ogni tocco dopo il piano va tutto da una parte e poi tutto dall'altra, per pulire davanti e dietro.
+- Carico pezzo: mandrino di lato e piano verso di te, per montare il pezzo comodi. Se il piano va dal lato sbagliato c'è «Carico pezzo: cambia lato».
+- Vai sopra lo zero del pezzo: la fresa sale e si ferma sopra lo zero, senza scendere.
+- Giro del contorno: il mandrino fa il giro dell'ingombro del lavoro aperto, per vedere se sta nel pezzo.
+- Parcheggio: manda il mandrino alla posizione di riposo.
+- Pulsante tuo: scrivi tu i comandi e il nome; prima di mandarli il programma te li fa rileggere.
+
 ## Versione 0.1.33 · 24/12/2026
 
 - Versione allineata a MillDeck e ADL CAM: i tre programmi si aggiornano insieme.
