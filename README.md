@@ -4,23 +4,25 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.34 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.35 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.34 · 24/12/2026
+## Novità della versione 0.1.35 · 25/12/2026
 
-- Macro della macchina: nella pagina Macchina, dentro «Vai a…», la nuova voce «Macro» coi movimenti pronti. Ogni macro prima alza la fresa e poi si sposta, chiede conferma e parte solo a macchina collegata e ferma.
-- Vai al cambio utensile: porta il mandrino al punto del cambio senza rifare gli zeri.
-- Pulizia: un pulsante solo. Al primo tocco il mandrino va al centro; a ogni tocco dopo il piano va tutto da una parte e poi tutto dall'altra, per pulire davanti e dietro.
-- Carico pezzo: mandrino di lato e piano verso di te, per montare il pezzo comodi. Se il piano va dal lato sbagliato c'è «Carico pezzo: cambia lato».
-- Vai sopra lo zero del pezzo: la fresa sale e si ferma sopra lo zero, senza scendere.
-- Giro del contorno: il mandrino fa il giro dell'ingombro del lavoro aperto, per vedere se sta nel pezzo.
-- Parcheggio: manda il mandrino alla posizione di riposo.
-- Pulsante tuo: scrivi tu i comandi e il nome; prima di mandarli il programma te li fa rileggere.
+- Pagina Macchina: due cursori affiancati al posto della manopola, «Lavoro (avanzamento)» e «Mandrino (giri)», dal 10 al 200%, ognuno con numero grande, pulsanti − e + e «Torna a 100».
+- I cursori mostrano sempre il valore dichiarato dalla macchina, lo stesso delle finestrelle «Avanzamento» e «Mandrino»; sotto il cursore del mandrino si leggono i giri al minuto.
+- Calo dei giri: l'indicatore è verde con «OK» quando il mandrino tiene i giri, giallo dal 10% e rosso dal 30%.
+- Morsa a basso profilo: tre appoggi col disegno, «Pezzo sopra» (sui dentini), «Pezzo sotto» (sulla base) e «Su uno spessore».
+- Morsa a basso profilo: la ganascia mobile si chiude da sola su ogni pezzo nuovo, anche dopo «A filo · apri mobile» o una regolazione a mano.
+- «Correggi l'utensile indicato…» cambia solo il numero dell'utensile: la finestra ora lo dice, chiede conferma e mostra la lunghezza che resta.
+- Dopo la correzione il riquadro Utensile mostra la lunghezza in rosso con «non misurata».
+- Finché la lunghezza non viene misurata («Calibra» o «Cambia utensile…») il programma non avvia il lavoro, non prende lo zero Z, non fa la sonda Z e non fa il livellamento, e spiega perché.
+- Il segno di lunghezza non misurata resta anche chiudendo e riaprendo il programma; si toglie quando la macchina misura.
+- Fresa sul mandrino col rivestimento della fresa vera, riconosciuta dal codice di catalogo.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
