@@ -4,32 +4,37 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.36 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.37 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.36 · 26/12/2026
+## Novità della versione 0.1.37 · 26/12/2026
 
-- Pagina Macchina: i due cursori «Lavoro (avanzamento)» e «Mandrino (giri)» ora sono verticali, color metallo e senza riquadro attorno: rosso il lavoro, azzurro il mandrino, numero grande, pulsanti − e + e «Torna a 100».
-- I cursori si muovono trascinando in su e in giù o con le frecce della tastiera, dal 10 al 200%.
+- Collegamento col cavo USB: la Z1 collegata col cavo compare in «Cerca macchine» come «Z1 · USB» e si collega come in Wi-Fi. Serve il driver USB installato da Makera Studio.
+- Collegamento in seriale: le porte COM del computer compaiono in «Cerca macchine» e la macchina si collega anche da lì (115200).
+- Ricollegamento automatico: se la linea cade durante il lavoro il programma riprova da solo fino a 5 volte, ogni 3 secondi, e dice a che tentativo è. Si spegne con «Ricollega da solo se cade la linea».
+- Uscita esterna automatica nella lavorazione guidata: l'accessorio collegato all'uscita esterna si accende e si spegne insieme al mandrino.
+- Avviso di manutenzione dopo 50 ore di lavoro: le ore si leggono dalla macchina; nella finestra «Manutenzione fatta» azzera il conto, «Ricordamelo più tardi» lo rimanda.
+- Nella pagina Macchina compaiono le ore di lavoro della macchina e quante ne mancano alla prossima manutenzione.
+- La telecamera resta disponibile solo col collegamento Wi-Fi; col cavo USB o in seriale il programma lo dice.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
 
 ## Funzioni principali
 
-1. **Preparazione guidata del lavoro.** Dal grezzo all’avvio, raccoglie fissaggio, origine, scansione del margine, misura Z, livellamento sul piano e accessori. Trasferisce il file locale sulla SD prima di avviarlo. Prevede percorsi dedicati al quarto asse e ai lavori solo laser; i file misti fresa/laser mantengono la preparazione per fresatura.
+1. **Preparazione guidata del lavoro.** Dal grezzo all’avvio, raccoglie fissaggio, origine, scansione del margine, misura Z, livellamento sul piano e accessori. L’uscita esterna automatica accende e spegne col mandrino l’accessorio collegato all’uscita esterna. Trasferisce il file locale sulla SD prima di avviarlo. Prevede percorsi dedicati al quarto asse e ai lavori solo laser; i file misti fresa/laser mantengono la preparazione per fresatura.
 2. **Controllo della macchina.** Coordinate macchina e lavoro, movimenti X/Y/Z/A a passi, homing, richiami di posizione, origine, pausa, ripresa, arresto, sblocco, Reset e console. Due cursori verticali regolano dal 10 al 200% l’avanzamento («Lavoro») e i giri del mandrino («Mandrino») e mostrano il valore dichiarato dalla macchina. Macro della macchina: cambio utensile, pulizia, carico del pezzo, carico di lato, zero, contorno, parcheggio e «Pulsante tuo».
 3. **Origine e sonde.** Riferimenti Anchor1, Anchor2, morsa, quarto asse o origine attuale; proposta dell’origine CAM quando presente nel file. La sonda guidata cerca angoli e centri, mentre la sonda a filo acquisisce lo zero Z. Sono disponibili avvicinamento facoltativo e riepilogo dell’ultima tastatura.
 4. **Anteprima e simulazione 3D.** Percorso, grezzo, utensile e fissaggi, riproduzione regolabile e asportazione approssimata sul piano e sul quarto asse. Legge archi nei piani G17, G18 e G19. Durante il lavoro segue posizione e avanzamento comunicati dalla macchina; non sostituisce il controllo del montaggio e delle collisioni.
 5. **Allestimento del piano.** MDF, squadra Anchor1 da 5 o 10 mm, morsa bassa, quarto asse, morsetti laterali, staffe superiori, letto sottovuoto e CoinVise per dischi. Aggancio ai fori, ganasce e quote aiutano a rappresentare il fissaggio reale; gli elementi grafici non rilevano né azionano gli accessori.
 6. **Utensili e mandrino.** Schede e modelli 3D dalle quote disponibili, cambio guidato, calibrazione e dichiarazione dell’utensile. Nel passo Avvio compare il confronto tra utensile montato e prima fresa richiesta, con **Cambia ora**. Il mandrino dispone di avvio manuale e riscaldamento in tre gradini configurabili.
 7. **File locali e archivio SD.** Apertura anche tramite trascinamento, cartelle, ricerca, ordinamento, caricamento multiplo, rinomina, eliminazione e spazio disponibile. I progetti Makera `.mks` e `.mkc` richiedono un programma macchina associato valido: non vengono convertiti in nuovo G-code.
-8. **Collegamento e telecamera.** Ricerca in rete, IP manuale, ultimo collegamento ricordato e configurazione del Wi-Fi tramite Bluetooth. La telecamera mostra il pezzo e permette il posizionamento visivo nella guidata dopo l’allineamento con la sonda 3D.
-9. **Manutenzione.** Ingressi, uscite, temperature, segnale Wi-Fi e procedura guidata dei finecorsa; parametri Base e Avanzate, ripristino e valori predefiniti. Aggiornamento firmware da file e consultazione delle release ufficiali.
+8. **Collegamento e telecamera.** Collegamento in Wi-Fi, col cavo USB o in seriale (porte COM); ricerca in rete e dei cavi collegati, IP manuale, ultimo collegamento ricordato, ricollegamento automatico se la linea cade (fino a 5 tentativi, si può spegnere) e configurazione del Wi-Fi tramite Bluetooth. La telecamera funziona solo in Wi-Fi. La telecamera mostra il pezzo e permette il posizionamento visivo nella guidata dopo l’allineamento con la sonda 3D.
+9. **Manutenzione.** Avviso dopo 50 ore di lavoro della macchina, lette dalla macchina, con «Manutenzione fatta» e «Ricordamelo più tardi». Ingressi, uscite, temperature, segnale Wi-Fi e procedura guidata dei finecorsa; parametri Base e Avanzate, ripristino e valori predefiniti. Aggiornamento firmware da file e consultazione delle release ufficiali.
 10. **Aggiornamenti e personalizzazione.** Ricerca degli aggiornamenti del programma all’avvio e ogni 30 minuti, download e installazione con riavvio. Cinque lingue e sei stili: Petrolio, Chiaro, Scuro, Schiarito, Artico e Mocha. Le figure previste possono essere sostituite con immagini proprie.
 
 ## Requisiti e installazione
