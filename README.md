@@ -4,25 +4,17 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.35 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.36 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.35 · 25/12/2026
+## Novità della versione 0.1.36 · 26/12/2026
 
-- Pagina Macchina: due cursori affiancati al posto della manopola, «Lavoro (avanzamento)» e «Mandrino (giri)», dal 10 al 200%, ognuno con numero grande, pulsanti − e + e «Torna a 100».
-- I cursori mostrano sempre il valore dichiarato dalla macchina, lo stesso delle finestrelle «Avanzamento» e «Mandrino»; sotto il cursore del mandrino si leggono i giri al minuto.
-- Calo dei giri: l'indicatore è verde con «OK» quando il mandrino tiene i giri, giallo dal 10% e rosso dal 30%.
-- Morsa a basso profilo: tre appoggi col disegno, «Pezzo sopra» (sui dentini), «Pezzo sotto» (sulla base) e «Su uno spessore».
-- Morsa a basso profilo: la ganascia mobile si chiude da sola su ogni pezzo nuovo, anche dopo «A filo · apri mobile» o una regolazione a mano.
-- «Correggi l'utensile indicato…» cambia solo il numero dell'utensile: la finestra ora lo dice, chiede conferma e mostra la lunghezza che resta.
-- Dopo la correzione il riquadro Utensile mostra la lunghezza in rosso con «non misurata».
-- Finché la lunghezza non viene misurata («Calibra» o «Cambia utensile…») il programma non avvia il lavoro, non prende lo zero Z, non fa la sonda Z e non fa il livellamento, e spiega perché.
-- Il segno di lunghezza non misurata resta anche chiudendo e riaprendo il programma; si toglie quando la macchina misura.
-- Fresa sul mandrino col rivestimento della fresa vera, riconosciuta dal codice di catalogo.
+- Pagina Macchina: i due cursori «Lavoro (avanzamento)» e «Mandrino (giri)» ora sono verticali, color metallo e senza riquadro attorno: rosso il lavoro, azzurro il mandrino, numero grande, pulsanti − e + e «Torna a 100».
+- I cursori si muovono trascinando in su e in giù o con le frecce della tastiera, dal 10 al 200%.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -30,7 +22,7 @@ Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 ## Funzioni principali
 
 1. **Preparazione guidata del lavoro.** Dal grezzo all’avvio, raccoglie fissaggio, origine, scansione del margine, misura Z, livellamento sul piano e accessori. Trasferisce il file locale sulla SD prima di avviarlo. Prevede percorsi dedicati al quarto asse e ai lavori solo laser; i file misti fresa/laser mantengono la preparazione per fresatura.
-2. **Controllo della macchina.** Coordinate macchina e lavoro, movimenti X/Y/Z/A a passi, homing, richiami di posizione, origine, pausa, ripresa, arresto, sblocco, Reset e console. La manopola dell’avanzamento regola dal 10 al 200% e mostra il valore dichiarato dalla macchina.
+2. **Controllo della macchina.** Coordinate macchina e lavoro, movimenti X/Y/Z/A a passi, homing, richiami di posizione, origine, pausa, ripresa, arresto, sblocco, Reset e console. Due cursori verticali regolano dal 10 al 200% l’avanzamento («Lavoro») e i giri del mandrino («Mandrino») e mostrano il valore dichiarato dalla macchina. Macro della macchina: cambio utensile, pulizia, carico del pezzo, carico di lato, zero, contorno, parcheggio e «Pulsante tuo».
 3. **Origine e sonde.** Riferimenti Anchor1, Anchor2, morsa, quarto asse o origine attuale; proposta dell’origine CAM quando presente nel file. La sonda guidata cerca angoli e centri, mentre la sonda a filo acquisisce lo zero Z. Sono disponibili avvicinamento facoltativo e riepilogo dell’ultima tastatura.
 4. **Anteprima e simulazione 3D.** Percorso, grezzo, utensile e fissaggi, riproduzione regolabile e asportazione approssimata sul piano e sul quarto asse. Legge archi nei piani G17, G18 e G19. Durante il lavoro segue posizione e avanzamento comunicati dalla macchina; non sostituisce il controllo del montaggio e delle collisioni.
 5. **Allestimento del piano.** MDF, squadra Anchor1 da 5 o 10 mm, morsa bassa, quarto asse, morsetti laterali, staffe superiori, letto sottovuoto e CoinVise per dischi. Aggancio ai fori, ganasce e quote aiutano a rappresentare il fissaggio reale; gli elementi grafici non rilevano né azionano gli accessori.
@@ -77,11 +69,11 @@ Nelle finestre basse la console mostra l’ultimo messaggio. **Apri** espande cr
 
 ### Avanzamento, avvicinamento e pausa
 
-La manopola sotto Movimento regola l’avanzamento dal 10 al 200%, a passi di 1%, con trascinamento, rotella, frecce o pulsanti − e +. **Normale** richiede il 100%. Un clic sul bordo non cambia la velocità. La finestrella Avanzamento e la manopola mostrano il valore dichiarato dalla macchina; senza collegamento o lettura valida compare un trattino e i comandi sono disattivati.
+Il cursore verticale «Lavoro (avanzamento)» regola l’avanzamento dal 10 al 200%, a passi di 1%, trascinando in su e in giù, con le frecce o coi pulsanti − e +; accanto, il cursore «Mandrino (giri)» regola allo stesso modo i giri del mandrino e sotto mostra i giri al minuto. «Torna a 100» riporta il valore al 100%. **Normale** richiede il 100%. Un clic sul bordo non cambia la velocità. La finestrella Avanzamento e il cursore mostrano il valore dichiarato dalla macchina; senza collegamento o lettura valida compare un trattino e i comandi sono disattivati.
 
 La regolazione vale per i nuovi movimenti. Quelli già in coda terminano con la velocità precedente: il firmware 1.1.4 prevede una coda di 32 movimenti, salvo diversa configurazione. Per avvicinarti lentamente, puoi richiedere il 10–20% prima dell’avvio, controllando poi il valore effettivo: i cicli automatici possono riportarlo al 100%. L’interfaccia segue quel valore senza ripristinare quello precedente.
 
-Durante il trascinamento vengono inviati al massimo dieci comandi al secondo, compreso l’ultimo valore scelto; STOP e perdita del collegamento cancellano quelli in attesa. Se il firmware dichiara una percentuale oltre il 200%, il numero la mostra, mentre i comandi della manopola restano nel campo 10–200%.
+Durante il trascinamento vengono inviati al massimo dieci comandi al secondo, compreso l’ultimo valore scelto; STOP e perdita del collegamento cancellano quelli in attesa. Se il firmware dichiara una percentuale oltre il 200%, il numero la mostra, mentre i comandi del cursore restano nel campo 10–200%.
 
 **Pausa** attende i movimenti in coda. Aspetta lo stato effettivo e non spostare gli assi durante la pausa; **Riprendi** continua il lavoro. Anche il feed hold del firmware Z1 1.1.4 blocca i movimenti nuovi senza interrompere quelli già preparati: non garantisce un arresto immediato. **STOP** annulla il lavoro.
 
