@@ -4,18 +4,17 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.38 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.39 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.38 · 27/12/2026
+## Novità della versione 0.1.39 · 27/12/2026
 
-- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
-- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
-- Tolto il comando «Allinea telecamera».
+- Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.
+- Riscaldamento del mandrino: il pulsante ora dice «Riscaldamento mandrino» ed è più staccato dai comandi della velocità, con una riga di separazione.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
