@@ -4,22 +4,18 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.37 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.38 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.37 · 26/12/2026
+## Novità della versione 0.1.38 · 27/12/2026
 
-- Collegamento col cavo USB: la Z1 collegata col cavo compare in «Cerca macchine» come «Z1 · USB» e si collega come in Wi-Fi. Serve il driver USB installato da Makera Studio.
-- Collegamento in seriale: le porte COM del computer compaiono in «Cerca macchine» e la macchina si collega anche da lì (115200).
-- Ricollegamento automatico: se la linea cade durante il lavoro il programma riprova da solo fino a 5 volte, ogni 3 secondi, e dice a che tentativo è. Si spegne con «Ricollega da solo se cade la linea».
-- Uscita esterna automatica nella lavorazione guidata: l'accessorio collegato all'uscita esterna si accende e si spegne insieme al mandrino.
-- Avviso di manutenzione dopo 50 ore di lavoro: le ore si leggono dalla macchina; nella finestra «Manutenzione fatta» azzera il conto, «Ricordamelo più tardi» lo rimanda.
-- Nella pagina Macchina compaiono le ore di lavoro della macchina e quante ne mancano alla prossima manutenzione.
-- La telecamera resta disponibile solo col collegamento Wi-Fi; col cavo USB o in seriale il programma lo dice.
+- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
+- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
+- Tolto il comando «Allinea telecamera».
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->

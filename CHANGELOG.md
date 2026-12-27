@@ -2,6 +2,12 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.38 · 27/12/2026
+
+- Pulsante «Wiki Makera» per aprire la documentazione ufficiale della macchina.
+- Nuova macro «Vai a X Y»: porta la macchina al punto scritto, alzando prima la fresa.
+- Tolto il comando «Allinea telecamera».
+
 ## Versione 0.1.37 · 26/12/2026
 
 - Collegamento col cavo USB: la Z1 collegata col cavo compare in «Cerca macchine» come «Z1 · USB» e si collega come in Wi-Fi. Serve il driver USB installato da Makera Studio.
