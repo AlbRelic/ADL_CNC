@@ -2,6 +2,10 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.41 · 28/12/2026
+
+- Aspetto comune ai programmi ADL aggiornato: l'intestazione delle Impostazioni del programma si allinea a quella di ADL CAM e MillDeck.
+
 ## Versione 0.1.40 · 28/12/2026
 
 - README e scheda del sito con le schermate aggiornate del programma.
