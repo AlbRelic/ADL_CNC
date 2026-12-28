@@ -2,6 +2,10 @@
 
 Tutte le novità, versione per versione, dalla più recente alla prima.
 
+## Versione 0.1.40 · 28/12/2026
+
+- README e scheda del sito con le schermate aggiornate del programma.
+
 ## Versione 0.1.39 · 27/12/2026
 
 - Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.

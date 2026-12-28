@@ -4,17 +4,16 @@ Prepara e controlla le lavorazioni su **Makera Z1 e Z1 Pro**: collega la macchin
 
 ADL CNC è un controller per Windows rivolto a chi dispone già di percorsi macchina preparati in un CAM. È utile quando si monta un nuovo pezzo, si cambia fissaggio, si cerca uno zero con la sonda o si ripete un programma conservato sulla macchina. Le procedure guidate riuniscono impostazioni e comandi che altrimenti andrebbero richiamati separatamente, aiutando a mantenere coerenti file, utensile e posizione del pezzo.
 
-**Versione: 0.1.39 · Distribuzione: Solo A Pagamento.**
+**Versione: 0.1.40 · Distribuzione: Solo A Pagamento.**
 
 Il programma non genera percorsi da disegni o modelli CAD. Richiede un programma macchina compatibile con la Z1 e gli accessori necessari alle operazioni scelte.
 
 © 2026 Alberto DevLabs — [albertodevlabs.it](https://albertodevlabs.it). Makera e Z1 sono marchi dei rispettivi proprietari.
 
 <!-- novita:inizio -->
-## Novità della versione 0.1.39 · 27/12/2026
+## Novità della versione 0.1.40 · 28/12/2026
 
-- Impostazioni del programma (⚙): nuova voce «Dimensione interfaccia» con Automatica, 100 %, 125 % e 150 %. Automatica rimpicciolisce la finestra solo sugli schermi piccoli; con 125 % o 150 % testi e pulsanti diventano più grandi, comodo sui portatili e sui monitor da 14 pollici. La scelta si applica subito e resta anche alla riapertura.
-- Riscaldamento del mandrino: il pulsante ora dice «Riscaldamento mandrino» ed è più staccato dai comandi della velocità, con una riga di separazione.
+- README e scheda del sito con le schermate aggiornate del programma.
 
 Tutte le versioni, una per una: [CHANGELOG.md](CHANGELOG.md).
 <!-- novita:fine -->
@@ -133,21 +132,8 @@ Le figure personalizzate si collocano in `immagini` accanto a `ADL_CNC.exe`, con
 
 ## Schermate
 
-| Schermata | Schermata |
-|---|---|
-| ![Schermata 01](images/screenshots/01.png) | ![Schermata 02](images/screenshots/02.png) |
-| ![Schermata 03](images/screenshots/03.png) | ![Schermata 04](images/screenshots/04.png) |
-| ![Schermata 05](images/screenshots/05.png) | ![Schermata 06](images/screenshots/06.png) |
-| ![Schermata 07](images/screenshots/07.png) | ![Schermata 08](images/screenshots/08.png) |
-| ![Schermata 09](images/screenshots/09.png) | ![Schermata 10](images/screenshots/10.png) |
-| ![Schermata 11](images/screenshots/11.png) | ![Schermata 12](images/screenshots/12.png) |
-| ![Schermata 13](images/screenshots/13.png) | ![Schermata 14](images/screenshots/14.png) |
-| ![Schermata 15](images/screenshots/15.png) | ![Schermata 16](images/screenshots/16.png) |
-| ![Schermata 17](images/screenshots/17.png) | ![Schermata 18](images/screenshots/18.png) |
-| ![Schermata 19](images/screenshots/19.png) | ![Schermata 20](images/screenshots/20.png) |
-| ![Schermata 21](images/screenshots/21.png) | ![Schermata 22](images/screenshots/22.png) |
-| ![Schermata 23](images/screenshots/23.png) | ![Schermata 24](images/screenshots/24.png) |
-| ![Schermata 25](images/screenshots/25.png) | ![Schermata 26](images/screenshots/26.png) |
-| ![Schermata 27](images/screenshots/27.png) | ![Schermata 28](images/screenshots/28.png) |
-| ![Schermata 29](images/screenshots/29.png) | ![Schermata 30](images/screenshots/30.png) |
-| ![Schermata 31](images/screenshots/31.png) | |
+![Schermata 1](images/screenshots/01.png)
+
+![Schermata 2](images/screenshots/02.png)
+
+![Schermata 3](images/screenshots/03.png)
